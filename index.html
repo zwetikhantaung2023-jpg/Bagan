@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title class="stone-text">Bagan – Ancient City of Temples</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Explore Bagan — history, temples, pagodas, travel tips, and maps for visiting the ancient city of Bagan, Myanmar.">
+    <link rel="icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+    <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:auto;">Skip to main content</a>
+
+    <nav class="top-nav" aria-label="Main navigation">
+        <div class="logo">Bagan History</div>
+        <ul class="nav-links">
+            <li><a href="#early-history">History</a></li>
+            <li><a href="#pagodas">Pagodas</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+    </nav>
+
+    <button id="modeToggle" class="nav-toggle" type="button" aria-pressed="false" aria-label="Toggle color mode">☀️</button>
+
+<header id="main" class="hero">
+
+    <div class="hero-content">
+        <span class="tag">TRAVEL • HISTORY</span>
+        <h1 class="stone-text">Bagan: Ancient City of Temples</h1>
+        <p>
+            Explore the history, pagodas, sunrise views, and cultural legacy
+            of over 2,000 temples built between the 9th and 13th centuries.
+        </p>
+    </div>
+    <div class="scroll-indicator">↓ Scroll</div>
+
+</header>
+<div class="temple-divider"></div>
+
+<section id="map">
+    
+</div>
+
+     <h2 class="stone-text">Bagan pagoda Map</h2>
+
+    <p>
+        Click a pagoda name to explore its location and historical importance.
+        These temples were built between the 9th and 13th centuries.
+    </p>
+
+    <div class="map-layout"></div>
+        <!-- PAGODA LIST -->
+        <ul class="pagoda-list">
+            <li>
+                <button onclick="showPagoda('ananda')">🏺 Ananda Temple</button>
+            </li>
+            <li>
+                <button onclick="showPagoda('shwezigon')">🏺 Shwezigon Pagoda</button>
+            </li>
+            <li>
+                <button onclick="showPagoda('thatbyinnyu')">🏺 Thatbyinnyu Temple</button>
+            </li>
+            <li>
+                <button onclick="showPagoda('dhammayangyi')">🏺 Dhammayangyi Temple</button>
+            </li>
+
+        </ul>
+
+        <!-- MAP -->
+        <div class="map-container">
+            <iframe
+                id="mapFrame"
+                src="https://www.google.com/maps?q=Ananda%20Temple%20Bagan&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="fact-box" id="pagodaInfo">
+        <span class="fact-icon">📜</span>
+        <strong>Exam Fact:</strong>
+        Select a pagoda to see historical information.
+    </div>
+</section>
+
+<div class="temple-divider"></div>
+
+<section id="directions">
+    <h2>🧭 How to Get to Bagan</h2>
+
+    <div class="fact-box">
+        <p><b>From Yangon:</b> Flight (1 hr 20 min), Bus (9–10 hrs)</p>
+        <p><b>From Mandalay:</b> Bus (4–5 hrs), Car (4 hrs)</p>
+        <p><b>Nearest Airport:</b> Nyaung U Airport</p>
+        <p><b>Local Transport:</b> E-bikes, bicycles, horse carts</p>
+    </div>
+
+    <p>
+        Bagan is easily accessible by air, road, and river. Most visitors stay in Nyaung U or
+        Old Bagan and explore temples using electric bikes.
+    </p>
+</section>
+<div class="temple-divider"></div>
+
+<section id="balloon">
+    <h2>🌄 Sunrise Balloon Route</h2>
+
+    <p>
+        Hot air balloons fly over Bagan at sunrise, offering breathtaking views of temples,
+        rivers, and plains. Flights depend on wind direction and weather.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/bagan-balloon.jpg" alt="Bagan hot air balloon route">
+        <figcaption>
+            Typical sunrise balloon flight path over Old Bagan and the Ayeyarwady River.
+        </figcaption>
+    </figure>
+
+    <div class="fact-box">
+        <p><b>Best Time:</b> October – March</p>
+        <p><b>Flight Time:</b> 45–60 minutes</p>
+        <p><b>View:</b> Over 2,000 temples at sunrise</p>
+    </div>
+
+</section>
+<div class="temple-divider"></div>
+
+<section id="timeline">
+    <h2>📅 Historical Timeline of Bagan</h2>
+
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>849 CE – Founding of Bagan</h3>
+            <p>King Pyinbya established the first fortified settlement in Bagan.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1044–1077 CE – Reign of King Anawrahta</h3>
+            <p>Anawrahta unified Myanmar and introduced Theravada Buddhism as state religion.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1105 CE – Construction of Ananda Temple</h3>
+            <p>One of the most famous temples of Bagan, a masterpiece of Mon-style architecture.</p>
+            <figure class="figure">
+                <img src="Bagan/Ananda.jpg" alt="Ananda Temple">
+                <figcaption>Ananda Temple – Built in 1105, symbolizing the Buddha’s wisdom.</figcaption>
+            </figure>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1183 CE – Sulamani Temple</h3>
+            <p>Known for elegant proportions and mural paintings.</p>
+            <figure class="figure">
+                <img src="Bagan/Sulamani_Temple.jpg" alt="Sulamani Temple">
+                <figcaption>Sulamani Temple – Built in 1183, fine example of Bagan architecture.</figcaption>
+            </figure>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1270 CE – Dhammayangyi Temple</h3>
+            <p>The largest temple in Bagan, built by King Narathu.</p>
+            <figure class="figure">
+                <img src="Bagan/Dhammayangyi Temple.jpg" alt="Dhammayangyi Temple">
+                <figcaption>Dhammayangyi Temple – Massive structure with finely fitted bricks.</figcaption>
+            </figure>
+        </div>
+
+        <div class="timeline-item">
+            <h3>1287 CE – Mongol Invasions</h3>
+            <p>Led to the decline of Bagan as a political capital, but temples remained.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2019 CE – UNESCO World Heritage Site</h3>
+            <p>Bagan officially recognized by UNESCO for its cultural and historical importance.</p>
+            <figure class="figure">
+                <img src="Bagan/Today_pagan.jpg" alt="Bagan UNESCO Site">
+                <figcaption>UNESCO World Heritage Site – Preservation and tourism today.</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+<div class="temple-divider"></div>
+
+<section id="early-history">
+    <h2>Early History of Bagan</h2>
+    <p>
+        Bagan was founded in the 9th century by King Pyinbya.
+        At first, it was a small fortified city, but it later became the political,
+        religious, and cultural center of Myanmar.
+    </p>
+    <p>
+        The city benefited from its strategic location near the Ayeyarwady River,
+        which allowed trade, agriculture, and communication to flourish.
+    </p>
+    <img src="Bagan/bagan3.jpg">
+</section>
+<div class="temple-divider"></div>
+
+<section id="golden-age">
+    <h2>The Golden Age of Bagan (11th–13th Century)</h2>
+    <p>
+        Bagan reached its golden age during the reign of King Anawrahta in the 11th century.
+        He introduced Theravada Buddhism as the official religion of the kingdom.
+    </p>
+    <p>
+        Kings, queens, monks, and citizens built thousands of temples, pagodas,
+        monasteries, and libraries as acts of religious devotion.
+        It is believed that more than <b>10,000 structures</b> once stood in Bagan.
+    </p>
+
+    <figure class="figure">
+    <img src="Bagan/Palace.jpg">
+    <figcaption>The Palace of King Anawrahta.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="geography">
+    <h2>Geography & Strategic Location</h2>
+    <p>
+        Bagan is located on the central plains of Myanmar, on the eastern bank of the Ayeyarwady River.
+        Its fertile land supported agriculture, while the river facilitated trade and communication.
+        This strategic location allowed Bagan to grow into a powerful political and religious center.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/baganplain.jpg" alt="Bagan plains">
+        <figcaption>The fertile plains of Bagan, ideal for agriculture and settlement.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="kings">
+    <h2>Famous Kings of Bagan</h2>
+    <p>
+        Several kings shaped Bagan’s golden age:
+    </p>
+
+    <ul>
+        <li><b>King Anawrahta (1044–1077):</b> Unified Myanmar, established Theravada Buddhism as state religion.</li>
+        <li><b>King Kyanzittha (1084–1112):</b> Built Ananda Temple, strengthened Buddhist education.</li>
+        <li><b>King Alaungsithu (1112–1167):</b> Constructed Thatbyinnyu Temple, improved infrastructure and roads.</li>
+        <li><b>King Narathu (1167–1171):</b> Built Dhammayangyi Temple, known for the largest brick temple in Bagan.</li>
+    </ul>
+
+    <figure class="figure">
+        <img src="Bagan/King Anawrahta.jpg" alt="King Anawrahta statue">
+        <figcaption>King Anawrahta – Founder of the Pagan Empire and promoter of Theravada Buddhism.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="pagodas">
+    <div class="section-header">
+    <h2 class="stone-text">Pagodas of Bagan</h2>
+</div>
+
+    <h2>Major Pagodas & Temples</h2>
+    
+    <h3>Ananda Temple</h3>
+    <p>Built in 1105 by King Kyanzittha. Known as the "Westminster Abbey of Myanmar." It contains four standing Buddha statues facing the cardinal directions.</p>
+    <figure class="figure">
+        <img src="Bagan/Ananda.jpg" alt="Ananda Temple">
+        <figcaption>Ananda Temple – Famous for its symmetry and golden Buddha statues.</figcaption>
+    </figure>
+    <h3>Shwezigon Pagoda</h3>
+    <p>Commissioned by King Anawrahta and completed by King Kyanzittha. Holds relics of the Buddha and served as a prototype for later Burmese stupas.</p>
+    <figure class="figure">
+        <img src="Bagan/Shwezigon Pagoda.jpg" alt="Shwezigon Pagoda">
+        <figcaption>Shwezigon Pagoda – Model of Burmese stupa architecture.</figcaption>
+    </figure>
+
+    <h3>Dhammayangyi Temple</h3>
+    <p>Built by King Narathu. Known for its massive size and precise brickwork. Legend says the king built it to atone for his sins.</p>
+    <figure class="figure">
+        <img src="Bagan/Dhammayangyi Temple.jpg" alt="Dhammayangyi Temple">
+        <figcaption>Dhammayangyi Temple – Largest and most massive temple in Bagan.</figcaption>
+    </figure>
+
+    <h3>Thatbyinnyu Temple</h3>
+    <p>The tallest temple in Bagan, built by King Alaungsithu in the 12th century. Symbolizes the Buddha's omniscience.</p>
+    <figure class="figure">
+        <img src="Bagan/bagan1.jpg" alt="Thatbyinnyu Temple">
+        <figcaption>Thatbyinnyu Temple – Tallest temple in Bagan, 12th century.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="culture">
+    <h2>Religion, Culture, and Education</h2>
+    <p>
+        Theravada Buddhism dominated life in Bagan. Temples served not just for worship but also as educational centers.
+        Monks taught reading, writing, and Buddhist scriptures. Art, murals, and sculpture reflected both religion and daily life.
+    </p>
+    
+    <figure class="figure">
+        <img src="Bagan/bagan9.jpg" alt="Bagan temple murals">
+        <figcaption>Beautiful mural Paintings at Upali Thein, Bagan</figcaption>
+    </figure>
+
+    <figure class="figure">
+        <img src="Bagan/bagan8.jpg" alt="monk going for alms">
+        <figcaption>Monks going for alm in the morning.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="modern">
+    <h2>Modern Bagan and UNESCO Recognition</h2>
+    <p>
+        Today, Bagan is a major tourist destination and was designated a UNESCO World Heritage Site in 2019.
+        Restoration efforts aim to preserve temples while supporting tourism and education.
+        Hot air balloon rides at sunrise offer spectacular views of the temple plains.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/bagan10.jpg" alt="Bagan sunrise view">
+        <figcaption>Bagan morning – a breathtaking view of the plains and temples.</figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="architecture">
+    <h2>Temple Architecture</h2>
+    <p>
+        Bagan temples are famous for their massive brick structures,
+        pointed arches, vaulted corridors, and golden stupas.
+    </p>
+    <p>
+        Famous temples such as <b>Ananda Temple</b>, <b>Dhammayangyi Temple</b>,
+        and <b>Thatbyinnyu Temple</b> show advanced engineering and artistic skill.
+        Many temples were aligned with astronomical events and religious symbolism.
+    </p>
+    <img src="Bagan/concrete art.jpg">
+</section>
+<div class="temple-divider"></div>
+
+<section>
+    <h2>Bagan – Quick Facts</h2>
+    <div class="fact-box">
+        <p><b>Location:</b> Mandalay Region, Myanmar</p>
+        <p><b>Founded:</b> 9th Century</p>
+        <p><b>Famous for:</b> Ancient temples and pagodas</p>
+        <p><b>Religion:</b> Theravada Buddhism</p>
+        <p><b>UNESCO:</b> World Heritage Site (2019)</p>
+    </div>
+</section>
+<div class="temple-divider"></div>
+
+<section id="unesco">
+    <h2>UNESCO World Heritage Site</h2>
+    <p>
+        In 2019, Bagan was officially recognized as a UNESCO World Heritage Site.
+        This recognition highlights its global cultural and historical importance.
+    </p>
+    <p>
+        UNESCO works with Myanmar to preserve the temples,
+        protect archaeological remains, and promote sustainable tourism.
+    </p>
+</section>
+<div class="temple-divider"></div>
+
+<section id="ananda">
+    <h2>Ananda Temple</h2>
+    <p>
+        Ananda Temple was built in 1105 during the reign of King Kyanzittha.
+        It is considered one of the finest examples of Mon-style architecture in Bagan.
+    </p>
+    <p>
+        The temple contains four standing Buddha statues, each facing one of the
+        cardinal directions. The temple symbolizes the infinite wisdom of the Buddha.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Anandanight.jpg" alt="Ananda Temple">
+        <figcaption>
+            Ananda Temple – Built in 1105, famous for its symmetry and four standing Buddhas.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="shwezigon">
+    <h2>Shwezigon Pagoda</h2>
+    <p>
+        Shwezigon Pagoda was built by King Anawrahta and completed by King Kyanzittha.
+        It is one of the most important religious monuments in Bagan.
+    </p>
+    <p>
+        The pagoda is believed to enshrine relics of the Buddha,
+        including a bone and a tooth. It became a model for later Burmese stupas.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Shwezigonnight.jpg" alt="Shwezigon Pagoda">
+        <figcaption>
+            Shwezigon Pagoda – A prototype of Burmese Buddhist stupas.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="dhammayangyi">
+    <h2>Dhammayangyi Temple</h2>
+    <p>
+        Dhammayangyi Temple is the largest temple in Bagan and was built by King Narathu.
+        It is known for its massive size and mysterious history.
+    </p>
+    <p>
+        The temple is famous for its finely fitted brickwork.
+        According to legend, its construction was associated with the king’s attempt
+        to atone for his sins.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Dhammayangyi Temple.jpg" alt="Dhammayangyi Temple">
+        <figcaption>
+            Dhammayangyi Temple – The largest and most massive temple in Bagan.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+<section id="thatbyinnyu">
+    <h2>Thatbyinnyu Temple</h2>
+    <p>
+        Thatbyinnyu Temple is the tallest temple in Bagan and was built by King Alaung Sithu.
+        It is known for its impressive height and symbolic meaning.
+    </p>
+    <p>
+        Thatbyinnyu Temple in Bagan, Myanmar is famous for being Bagan's tallest temple, symbolizing the "Omniscience of the Buddha," showcasing innovative architecture with its two-story design, featuring impressive interior Buddha images, and standing as a significant monument within the UNESCO World Heritage Site.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/bagan1.jpg" alt="Thatbyinnyu Temple">
+        <figcaption>
+            Thatbyinnyu Temple – The tallest structure in ancient Bagan.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="daily-life">
+    <h2>Daily Life in Ancient Bagan</h2>
+    <p>
+        Life in ancient Bagan was centered around religion, agriculture, and trade.
+        Most people were farmers who depended on the Ayeyarwady River for irrigation.
+        Rice cultivation formed the backbone of the economy.
+    </p>
+    <p>
+        Monks played an important role in education and spiritual life.
+        Monasteries served as centers for learning, where people studied Buddhist texts,
+        writing, and traditional knowledge.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/baganplain.jpg" alt="Bagan plains">
+        <figcaption>
+            The fertile plains of Bagan where farming supported the ancient city.
+        </figcaption>
+    </figure>
+
+    <figure class="figure">
+        <img src="Bagan/bagan_village.jpg" alt="Bagan village life">
+        <figcaption>
+            Settlements around the temple zone where ordinary people lived and worked.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="murals">
+    <h2>Religious Art and Temple Murals</h2>
+    <p>
+        Many temples in Bagan are decorated with murals painted on plastered walls.
+        These murals depict scenes from the life of the Buddha, Jataka tales,
+        and everyday activities of ancient Myanmar society.
+    </p>
+    <p>
+        The paintings provide valuable historical evidence about clothing,
+        architecture, musical instruments, and social life during the Pagan period.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Buddhist stories..jpg" alt="Bagan mural paintings">
+        <figcaption>
+            Ancient mural paintings inside a Bagan temple showing Buddhist stories.
+        </figcaption>
+    </figure>
+
+    <figure class="figure">
+        <img src="Bagan/murals.jpg" alt="Temple interior">
+        <figcaption>
+            Interior corridors of Bagan temples where murals were preserved for centuries.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="more-pagodas">
+    <h2>Other Important Pagodas</h2>
+    <p>
+        In addition to famous temples like Ananda and Dhammayangyi,
+        Bagan is home to many other important pagodas that reflect
+        the artistic and religious achievements of the Pagan Kingdom.
+    </p>
+
+    <h3>Thatbyinnyu Temple</h3>
+    <p>
+        Thatbyinnyu Temple is the tallest temple in Bagan.
+        It was built during the reign of King Alaungsithu in the 12th century
+        and symbolizes the omniscience of the Buddha.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/bagan1.jpg" alt="Thatbyinnyu Temple">
+        <figcaption>
+            Thatbyinnyu Temple – The tallest structure in ancient Bagan.
+        </figcaption>
+    </figure>
+
+    <h3>Sulamani Temple</h3>
+    <p>
+        Sulamani Temple was built in 1183 and is known for its elegant proportions
+        and well-preserved mural paintings. It represents the mature style
+        of Bagan architecture.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Sulamani_Temple.jpg" alt="Sulamani Temple">
+        <figcaption>
+            Sulamani Temple – A refined example of late Bagan temple design.
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="landscape">
+    <h2>The Sacred Landscape of Bagan</h2>
+    <p>
+        Bagan is not just a collection of temples but a sacred landscape
+        spread across vast plains. Temples were carefully placed according
+        to religious beliefs, geography, and royal planning.
+    </p>
+    <p>
+        Sunrise and sunset were especially important moments,
+        symbolizing enlightenment and the cycle of life in Buddhism.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/sunrise.jpg" alt="Sunrise in Bagan">
+        <figcaption>
+            Sunrise over the Bagan plains, revealing hundreds of temples.
+        </figcaption>
+    </figure>
+
+    <figure class="figure">
+        <img src="Bagan/sunset.jpg" alt="Bagan sunset">
+        <figcaption>
+            Sunset in Bagan
+        </figcaption>
+    </figure>
+</section>
+<div class="temple-divider"></div>
+
+<section id="decline">
+    <h2>Decline of Bagan</h2>
+    <p>
+        Bagan began to decline in the late 13th century.
+        The Mongol invasions of 1287 weakened the kingdom,
+        and political power shifted to other regions.
+    </p>
+    <p>
+        Although Bagan was abandoned as a capital,
+        it remained an important religious center.
+        Earthquakes over the centuries damaged many temples,
+        but thousands still survive today.
+    </p>
+</section>
+<div class="temple-divider"></div>
+
+<section id="home">
+    <h2>Bagan – The Ancient Heart of Myanmar</h2>
+    <p>
+        Bagan is one of the greatest archaeological and historical sites in Southeast Asia.
+        Located on the eastern bank of the Ayeyarwady River, Bagan was the capital of the Pagan
+        Kingdom, which unified Myanmar for the first time in history.
+    </p>
+    <img src="Bagan/river view.jpg">
+</section>
+<div class="temple-divider"></div>
+<section id="mount Popa">
+    <h2>Mount Popa – The Sacred Mountain</h2>
+    <p>
+        Mount Popa is an extinct volcano located about 50 kilometers southeast of Bagan.
+        It is considered a sacred site and home to numerous nat (spirit) shrines.
+    </p>
+    <p>
+        Pilgrims climb the 777 steps to the summit, where they can enjoy panoramic views
+        of the surrounding plains and visit the various temples and shrines dedicated to the nats.
+    </p>
+
+    <figure class="figure">
+        <img src="Bagan/Mount Popa.jpg" alt="Mount Popa">
+        <figcaption>
+            Mount Popa – A sacred mountain and pilgrimage site near Bagan.
+        </figcaption>
+    </figure>
+
+</section>
+<div class="temple-divider"></div>
+<footer style="text-align: center; padding: 20px;">
+    <p style="color: #f5c16c;">&copy; 2024 Bagan History. All rights reserved. Alvin, Year-8</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+const reveal = () => {
+    sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            section.classList.add("show");
+        }
+    });
+};
+
+window.addEventListener("scroll", reveal);
+reveal();
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    let toggle = document.getElementById("modeToggle");
+    // Defensive: if the button is missing in the DOM, create and insert it into the nav
+    if (!toggle) {
+        console.warn('modeToggle not found — creating fallback toggle button.');
+        const nav = document.querySelector('.top-nav');
+        toggle = document.createElement('button');
+        toggle.id = 'modeToggle';
+        toggle.className = 'nav-toggle';
+        toggle.type = 'button';
+        toggle.textContent = '☀️';
+        toggle.setAttribute('aria-pressed', 'false');
+        toggle.setAttribute('aria-label', 'Toggle color mode');
+        if (nav) nav.appendChild(toggle);
+    }
+    const saved = localStorage.getItem('color-mode');
+    if (saved === 'light') document.body.classList.add('light');
+    if (saved === 'dark') document.body.classList.remove('light');
+
+    const updateButton = () => {
+        const isLight = document.body.classList.contains('light');
+        if (toggle) {
+            toggle.textContent = isLight ? '🌙' : '☀️';
+            toggle.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+            toggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+        }
+    };
+
+    updateButton();
+
+    if (toggle) {
+        toggle.addEventListener('click', function () {
+            document.body.classList.toggle('light');
+            const isLight = document.body.classList.contains('light');
+            localStorage.setItem('color-mode', isLight ? 'light' : 'dark');
+            updateButton();
+        });
+    }
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const nav = document.querySelector(".top-nav");
+
+    function handleScroll() {
+        if (window.scrollY > 60) {
+            nav.classList.add("scrolled");
+        } else {
+            nav.classList.remove("scrolled");
+        }
+    }
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll(); // run once on load
+});
+</script>
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, { threshold: 0.2 });
+
+document.querySelectorAll("section, .stone-text").forEach(el => {
+    observer.observe(el);
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    /* Light / Dark toggle */
+    const btn = document.getElementById("modeToggle");
+    btn.addEventListener("click", () => {
+        document.body.classList.toggle("light");
+        btn.textContent =
+            document.body.classList.contains("light") ? "🌙" : "☀️";
+    });
+
+    /* Sticky header color change */
+    const nav = document.querySelector(".top-nav");
+    window.addEventListener("scroll", () => {
+        nav.classList.toggle("scrolled", window.scrollY > 60);
+    });
+
+    /* Scroll reveal animations */
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll("section, .stone-text")
+        .forEach(el => observer.observe(el));
+});
+</script>
+<script>
+function showPagoda(name) {
+    const map = document.getElementById("mapFrame");
+    const info = document.getElementById("pagodaInfo");
+
+    if (name === "ananda") {
+        map.src = "https://www.google.com/maps?q=Ananda%20Temple%20Bagan&output=embed";
+        info.innerHTML = `
+            <strong>Ananda Temple (1105 AD)</strong><br>
+            Built during King Kyansittha’s reign, Ananda Temple is one of the
+            best-preserved and most beautiful temples in Bagan.
+        `;
+    }
+
+    if (name === "shwezigon") {
+        map.src = "https://www.google.com/maps?q=Shwezigon%20Pagoda%20Bagan&output=embed";
+        info.innerHTML = `
+            <strong>Shwezigon Pagoda (11th century)</strong><br>
+            A golden pagoda built by King Anawrahta, considered the prototype
+            of Burmese stupas.
+        `;
+    }
+
+    if (name === "thatbyinnyu") {
+        map.src = "https://www.google.com/maps?q=Thatbyinnyu%20Temple%20Bagan&output=embed";
+        info.innerHTML = `
+            <strong>Thatbyinnyu Temple (1144 AD)</strong><br>
+            The tallest temple in Bagan, symbolizing omniscience of the Buddha.
+        `;
+    }
+    if (name === "dhammayangyi") {
+        map.src = "https://www.google.com/maps?q=Dhammayangyi%20Temple%20Bagan&output=embed";
+        info.innerHTML = `
+            <strong>Dhammayangyi Temple (12th century)</strong><br>
+            The largest temple in Bagan, famous for its massive brick structure
+            and mysterious history linked to King Narathu.
+        `;
+    }
+}
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const toggleBtn = document.getElementById("modeToggle");
+    const factIcon = document.querySelector(".fact-icon");
+
+    function applyTheme(mode) {
+        if (mode === "light") {
+            document.body.classList.add("light");
+            toggleBtn.textContent = "🌙";
+            if (factIcon) factIcon.textContent = "📜";
+        } else {
+            document.body.classList.remove("light");
+            toggleBtn.textContent = "☀️";
+            if (factIcon) factIcon.textContent = "🏺";
+        }
+    }
+
+    const savedMode = localStorage.getItem("theme");
+
+    if (savedMode) {
+        applyTheme(savedMode);
+    } else {
+        const hour = new Date().getHours();
+        applyTheme(hour >= 6 && hour < 18 ? "light" : "dark");
+    }
+
+    toggleBtn.addEventListener("click", () => {
+        const isLight = document.body.classList.toggle("light");
+        const mode = isLight ? "light" : "dark";
+
+        localStorage.setItem("theme", mode);
+        applyTheme(mode);
+    });
+
+});
+</script>
+
+</body>
+</html>
